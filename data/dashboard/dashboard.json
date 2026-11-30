@@ -518,7 +518,7 @@
      "bars": [
       {
        "name": "United States",
-       "value": 2.01,
+       "value": 2.24,
        "period": "",
        "colour": "#9FB3C8"
       },
@@ -535,14 +535,14 @@
        "colour": "#9FB3C8"
       },
       {
-       "name": "Germany",
-       "value": 0.98,
+       "name": "Japan",
+       "value": 0.88,
        "period": "",
        "colour": "#9FB3C8"
       },
       {
-       "name": "Japan",
-       "value": 0.88,
+       "name": "Germany",
+       "value": 0.87,
        "period": "",
        "colour": "#9FB3C8"
       },
@@ -3804,7 +3804,7 @@
        {
         "who": "OBR",
         "colour": "#27AB83",
-        "value": 78.1
+        "value": 78.0
        }
       ]
      }

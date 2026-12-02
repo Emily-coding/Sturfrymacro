@@ -47,7 +47,7 @@
    "key": "jpn",
    "label": "Japan",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://data-explorer.oecd.org"
   },
   {
@@ -999,7 +999,7 @@
    "deu": null,
    "fra": null,
    "ita": null,
-   "jpn": null,
+   "jpn": 2.4,
    "can": 6.7
   }
  ],

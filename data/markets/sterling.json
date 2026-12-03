@@ -13,18 +13,18 @@
    "key": "usd",
    "label": "US$ per \u00a3",
    "_source": "live",
-   "_date": "2026-11-30",
+   "_date": "2026-12-01",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/"
   },
   {
    "key": "eur",
    "label": "\u20ac per \u00a3",
    "_source": "live",
-   "_date": "2026-11-30",
+   "_date": "2026-12-01",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/"
   }
  ],
- "data_through": "2026-11-30",
+ "data_through": "2026-12-01",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -6227,6 +6227,11 @@
    "date": "2026-11-30",
    "usd": 1.3032,
    "eur": 1.1978
+  },
+  {
+   "date": "2026-12-01",
+   "usd": 1.3028,
+   "eur": 1.1982
   }
  ],
  "theme": "blue-amber",

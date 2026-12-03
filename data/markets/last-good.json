@@ -4960,10 +4960,14 @@
 [
 "2026-11-30",
 4.0
+],
+[
+"2026-12-01",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 },
 "bond-yields-10y/de": {
 "obs": [
@@ -9982,10 +9986,14 @@
 [
 "2026-12-01",
 3.33
+],
+[
+"2026-12-02",
+3.38
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 },
 "bond-yields-10y/uk": {
 "obs": [
@@ -14944,10 +14952,14 @@
 [
 "2026-11-27",
 5.156
+],
+[
+"2026-11-30",
+5.1491
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 },
 "bond-yields-10y/us": {
 "obs": [
@@ -24820,10 +24832,18 @@
 [
 "2026-12-01",
 10785.4
+],
+[
+"2026-12-02",
+10924.1
+],
+[
+"2026-12-03",
+10957.24
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 },
 "gas-price-uk/gas": {
 "obs": [
@@ -30012,10 +30032,30 @@
 [
 "2026-11-24",
 91.8
+],
+[
+"2026-11-25",
+96.11
+],
+[
+"2026-11-26",
+98.14
+],
+[
+"2026-11-27",
+99.91
+],
+[
+"2026-11-30",
+99.13
+],
+[
+"2026-12-01",
+98.28
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-11-25"
+"stored": "2026-12-03"
 },
 "oil-prices/wti": {
 "obs": [
@@ -34910,10 +34950,26 @@
 [
 "2026-11-24",
 82.24
+],
+[
+"2026-11-25",
+84.02
+],
+[
+"2026-11-27",
+83.44
+],
+[
+"2026-11-30",
+82.77
+],
+[
+"2026-12-01",
+86.72
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-11-26"
+"stored": "2026-12-03"
 },
 "sterling/eur": {
 "obs": [
@@ -39876,10 +39932,14 @@
 [
 "2026-11-30",
 1.1978
+],
+[
+"2026-12-01",
+1.1982
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 },
 "sterling/usd": {
 "obs": [
@@ -44842,9 +44902,13 @@
 [
 "2026-11-30",
 1.3032
+],
+[
+"2026-12-01",
+1.3028
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-02"
+"stored": "2026-12-03"
 }
 }

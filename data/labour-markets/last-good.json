@@ -25721,10 +25721,14 @@
 [
 "2026-09",
 2.4
+],
+[
+"2026-10",
+2.4
 ]
 ],
 "source_url": "https://data-explorer.oecd.org",
-"stored": "2026-12-03"
+"stored": "2026-12-04"
 },
 "unemployment-g7/usa": {
 "obs": [

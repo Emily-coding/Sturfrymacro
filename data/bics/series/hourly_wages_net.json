@@ -26,7 +26,7 @@
    "question": "On average, how did employees' hourly wages in [month] [year] compare with employees' hourly wages in the previous calendar month?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "61-163 (31)"
+   "waves_used": "61-169 (32)"
   }
  ],
  "version_breaks": [],
@@ -132,7 +132,7 @@
    "group": "industry"
   }
  ],
- "data_through": "2026-07-31",
+ "data_through": "2026-10-31",
  "status": "ok",
  "data": [
   {
@@ -796,6 +796,29 @@
    "real-estate-activities": 13.6,
    "transportation-and-storage": 2.8,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 10.9
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 6.2,
+   "10-49": 11.6,
+   "100-249": 6.4,
+   "250": 7.5,
+   "50-99": 8.0,
+   "accommodation-and-food-service-activities": 6.9,
+   "administrative-and-support-service-activities": 7.5,
+   "all-businesses": 6.7,
+   "all-size-bands-excluding-0-9": 10.9,
+   "arts-entertainment-and-recreation": 5.6,
+   "construction": 9.3,
+   "education": -6.6,
+   "human-health-and-social-work-activities": 4.3,
+   "information-and-communication": -0.6,
+   "manufacturing": 9.1,
+   "other-service-activities": 26.7,
+   "professional-scientific-and-technical-activities": 4.7,
+   "real-estate-activities": 12.6,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 6.2
   }
  ]
 }

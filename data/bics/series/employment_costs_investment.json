@@ -21,7 +21,7 @@
    "question": "How does your business plan to adapt to any future increases in employment costs?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "117-163 (8)"
+   "waves_used": "117-169 (9)"
   }
  ],
  "version_breaks": [],
@@ -127,7 +127,7 @@
    "group": "industry"
   }
  ],
- "data_through": "2026-07-31",
+ "data_through": "2026-10-31",
  "status": "ok",
  "data": [
   {
@@ -319,6 +319,30 @@
    "real-estate-activities": 7.7,
    "transportation-and-storage": 7.3,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 11.3
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 8.2,
+   "10-49": 12.0,
+   "100-249": 8.5,
+   "250": 6.4,
+   "50-99": 10.9,
+   "accommodation-and-food-service-activities": 17.0,
+   "administrative-and-support-service-activities": 4.8,
+   "all-businesses": 8.5,
+   "all-size-bands-excluding-0-9": 11.6,
+   "arts-entertainment-and-recreation": 5.9,
+   "construction": 7.1,
+   "education": 16.6,
+   "human-health-and-social-work-activities": 3.7,
+   "information-and-communication": 11.1,
+   "manufacturing": 9.6,
+   "other-service-activities": 7.8,
+   "professional-scientific-and-technical-activities": 8.0,
+   "real-estate-activities": 12.6,
+   "transportation-and-storage": 4.8,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 8.3
   }
  ]
 }

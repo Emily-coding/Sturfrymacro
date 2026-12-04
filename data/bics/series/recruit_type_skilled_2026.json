@@ -21,7 +21,7 @@
    "question": "Which of the following employees has your business had difficulties recruiting in [month] [year]?",
    "population": "As a percentage of businesses not permanently stopped trading that experienced difficulties recruiting employees",
    "weighting": "count",
-   "waves_used": "163-163 (1)"
+   "waves_used": "163-169 (2)"
   }
  ],
  "version_breaks": [],
@@ -65,9 +65,19 @@
    "key": "human-health-and-social-work-activities",
    "label": "Human health and social work activities",
    "group": "industry"
+  },
+  {
+   "key": "professional-scientific-and-technical-activities",
+   "label": "Professional, scientific and technical activities",
+   "group": "industry"
+  },
+  {
+   "key": "transportation-and-storage",
+   "label": "Transportation and storage",
+   "group": "industry"
   }
  ],
- "data_through": "2026-07-31",
+ "data_through": "2026-10-31",
  "status": "ok",
  "data": [
   {
@@ -81,6 +91,19 @@
    "all-businesses": 43.2,
    "all-size-bands-excluding-0-9": 44.9,
    "human-health-and-social-work-activities": 21.5
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 51.3,
+   "10-49": 40.3,
+   "100-249": 48.3,
+   "250": 43.7,
+   "50-99": 40.3,
+   "all-businesses": 48.6,
+   "all-size-bands-excluding-0-9": 41.0,
+   "professional-scientific-and-technical-activities": 23.2,
+   "transportation-and-storage": 39.2
   }
  ]
 }

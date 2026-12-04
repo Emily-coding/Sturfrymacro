@@ -21,7 +21,7 @@
    "question": "Is your business currently experiencing a shortage of workers?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "42-168 (69)"
+   "waves_used": "42-169 (70)"
   }
  ],
  "version_breaks": [],
@@ -1770,6 +1770,30 @@
    "real-estate-activities": 6.5,
    "transportation-and-storage": 3.4,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 6.3
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 8.7,
+   "10-49": 17.4,
+   "100-249": 14.9,
+   "250": 10.5,
+   "50-99": 15.3,
+   "accommodation-and-food-service-activities": 15.5,
+   "administrative-and-support-service-activities": 8.7,
+   "all-businesses": 9.6,
+   "all-size-bands-excluding-0-9": 16.9,
+   "arts-entertainment-and-recreation": 1.6,
+   "construction": 16.1,
+   "education": 17.2,
+   "human-health-and-social-work-activities": 11.6,
+   "information-and-communication": 5.3,
+   "manufacturing": 9.2,
+   "other-service-activities": 14.9,
+   "professional-scientific-and-technical-activities": 8.2,
+   "real-estate-activities": 7.3,
+   "transportation-and-storage": 6.4,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 5.8
   }
  ]
 }

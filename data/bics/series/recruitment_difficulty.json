@@ -21,7 +21,7 @@
    "question": "Did your business experience any difficulties recruiting employees in [month] [year]?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "55-168 (59)"
+   "waves_used": "55-169 (60)"
   }
  ],
  "version_breaks": [],
@@ -1533,6 +1533,29 @@
    "real-estate-activities": 1.0,
    "transportation-and-storage": 7.0,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 5.4
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 5.7,
+   "10-49": 15.4,
+   "100-249": 15.7,
+   "250": 11.2,
+   "50-99": 15.4,
+   "accommodation-and-food-service-activities": 11.7,
+   "administrative-and-support-service-activities": 8.3,
+   "all-businesses": 6.7,
+   "all-size-bands-excluding-0-9": 15.3,
+   "arts-entertainment-and-recreation": 4.6,
+   "construction": 8.4,
+   "education": 17.0,
+   "human-health-and-social-work-activities": 12.2,
+   "information-and-communication": 1.4,
+   "manufacturing": 6.8,
+   "other-service-activities": 11.1,
+   "professional-scientific-and-technical-activities": 5.4,
+   "transportation-and-storage": 1.7,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 5.5
   }
  ]
 }

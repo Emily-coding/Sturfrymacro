@@ -21,7 +21,7 @@
    "question": "Is your business using, or intending to use, increased homeworking as a permanent business model going forward?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "14-163 (40)"
+   "waves_used": "14-169 (41)"
   }
  ],
  "version_breaks": [],
@@ -127,7 +127,7 @@
    "group": "industry"
   }
  ],
- "data_through": "2026-07-31",
+ "data_through": "2026-10-31",
  "status": "ok",
  "data": [
   {
@@ -1046,6 +1046,29 @@
    "real-estate-activities": 21.3,
    "transportation-and-storage": 14.1,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 12.2
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 19.5,
+   "10-49": 9.7,
+   "100-249": 14.6,
+   "250": 20.9,
+   "50-99": 14.7,
+   "administrative-and-support-service-activities": 25.4,
+   "all-businesses": 18.5,
+   "all-size-bands-excluding-0-9": 10.7,
+   "arts-entertainment-and-recreation": 17.5,
+   "construction": 6.6,
+   "education": 10.6,
+   "human-health-and-social-work-activities": 13.1,
+   "information-and-communication": 49.7,
+   "manufacturing": 11.0,
+   "other-service-activities": 4.2,
+   "professional-scientific-and-technical-activities": 36.1,
+   "real-estate-activities": 1.1,
+   "transportation-and-storage": 4.6,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 13.8
   }
  ]
 }

@@ -26,7 +26,7 @@
    "question": "How have your business\u2019s staffing costs changed over the last three months?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "55-163 (19)"
+   "waves_used": "55-169 (20)"
   }
  ],
  "version_breaks": [],
@@ -132,7 +132,7 @@
    "group": "industry"
   }
  ],
- "data_through": "2026-07-31",
+ "data_through": "2026-10-31",
  "status": "ok",
  "data": [
   {
@@ -516,6 +516,26 @@
    "professional-scientific-and-technical-activities": 21.1,
    "transportation-and-storage": 29.1,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 22.1
+  },
+  {
+   "date": "2026-10-31",
+   "wave": 169,
+   "0-9": 19.4,
+   "10-49": 31.7,
+   "100-249": 20.6,
+   "250": 21.5,
+   "50-99": 24.1,
+   "accommodation-and-food-service-activities": 24.5,
+   "administrative-and-support-service-activities": 20.8,
+   "all-businesses": 20.5,
+   "all-size-bands-excluding-0-9": 30.2,
+   "arts-entertainment-and-recreation": 21.7,
+   "education": 27.1,
+   "information-and-communication": 6.2,
+   "manufacturing": 21.8,
+   "other-service-activities": 18.5,
+   "professional-scientific-and-technical-activities": 23.4,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": 23.5
   }
  ]
 }

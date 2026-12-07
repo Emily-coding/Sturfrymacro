@@ -530,7 +530,7 @@
       },
       {
        "name": "Canada",
-       "value": 1.2,
+       "value": 1.78,
        "period": "",
        "colour": "#9FB3C8"
       },
@@ -548,13 +548,13 @@
       },
       {
        "name": "Italy",
-       "value": 0.48,
+       "value": 0.6,
        "period": "",
        "colour": "#9FB3C8"
       },
       {
        "name": "France",
-       "value": -0.3,
+       "value": -0.46,
        "period": "",
        "colour": "#9FB3C8"
       }

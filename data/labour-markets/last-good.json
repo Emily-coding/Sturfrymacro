@@ -26115,10 +26115,14 @@
 [
 "2026-10",
 4.1
+],
+[
+"2026-11",
+4.0
 ]
 ],
 "source_url": "https://data-explorer.oecd.org",
-"stored": "2026-11-10"
+"stored": "2026-12-08"
 },
 "unemployment/unemployment": {
 "next_release": "2026-12-15",

@@ -19,7 +19,7 @@
    "key": "usa",
    "label": "United States",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://data-explorer.oecd.org"
   },
   {
@@ -58,7 +58,7 @@
    "source_url": "https://data-explorer.oecd.org"
   }
  ],
- "data_through": "2026-10",
+ "data_through": "2026-11",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -1001,6 +1001,16 @@
    "ita": 6.5,
    "jpn": 2.4,
    "can": 6.7
+  },
+  {
+   "date": "2026-11",
+   "gbr": null,
+   "usa": 4.0,
+   "deu": null,
+   "fra": null,
+   "ita": null,
+   "jpn": null,
+   "can": null
   }
  ],
  "theme": "blue-amber",

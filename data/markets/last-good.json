@@ -4980,10 +4980,14 @@
 [
 "2026-12-07",
 4.0
+],
+[
+"2026-12-08",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "bond-yields-10y/de": {
 "obs": [
@@ -10022,10 +10026,14 @@
 [
 "2026-12-08",
 3.25
+],
+[
+"2026-12-09",
+3.22
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "bond-yields-10y/uk": {
 "obs": [
@@ -15004,10 +15012,14 @@
 [
 "2026-12-04",
 5.1501
+],
+[
+"2026-12-07",
+5.1136
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "bond-yields-10y/us": {
 "obs": [
@@ -19934,10 +19946,18 @@
 [
 "2026-12-07",
 5.01
+],
+[
+"2026-12-08",
+5.01
+],
+[
+"2026-12-09",
+4.92
 ]
 ],
 "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "ftse-100/ftse100": {
 "obs": [
@@ -24923,11 +24943,15 @@
 ],
 [
 "2026-12-08",
-10951.74
+10951.7
+],
+[
+"2026-12-09",
+10978.17
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "gas-price-uk/gas": {
 "obs": [
@@ -30136,10 +30160,30 @@
 [
 "2026-12-01",
 98.28
+],
+[
+"2026-12-02",
+101.81
+],
+[
+"2026-12-03",
+99.52
+],
+[
+"2026-12-04",
+96.89
+],
+[
+"2026-12-07",
+95.19
+],
+[
+"2026-12-08",
+101.36
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-12-03"
+"stored": "2026-12-09"
 },
 "oil-prices/wti": {
 "obs": [
@@ -35050,10 +35094,30 @@
 [
 "2026-12-01",
 86.72
+],
+[
+"2026-12-02",
+87.39
+],
+[
+"2026-12-03",
+84.71
+],
+[
+"2026-12-04",
+85.15
+],
+[
+"2026-12-07",
+83.58
+],
+[
+"2026-12-08",
+84.21
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-12-03"
+"stored": "2026-12-09"
 },
 "sterling/eur": {
 "obs": [
@@ -40036,10 +40100,14 @@
 [
 "2026-12-07",
 1.1958
+],
+[
+"2026-12-08",
+1.1965
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 },
 "sterling/usd": {
 "obs": [
@@ -45022,9 +45090,13 @@
 [
 "2026-12-07",
 1.2994
+],
+[
+"2026-12-08",
+1.3012
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-08"
+"stored": "2026-12-09"
 }
 }

@@ -54,7 +54,7 @@
    "key": "can",
    "label": "Canada",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://data-explorer.oecd.org"
   }
  ],
@@ -1010,7 +1010,7 @@
    "fra": null,
    "ita": null,
    "jpn": null,
-   "can": null
+   "can": 6.4
   }
  ],
  "theme": "blue-amber",

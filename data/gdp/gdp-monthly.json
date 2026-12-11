@@ -12,12 +12,12 @@
    "key": "gva",
    "label": "Monthly GDP (GVA)",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/ecy2/mgdp"
   }
  ],
- "data_through": "2026-09",
- "next_release": "2026-12-11",
+ "data_through": "2026-10",
+ "next_release": "2027-01-15",
  "status": "ok",
  "data": [
   {
@@ -390,6 +390,10 @@
   },
   {
    "date": "2026-09",
+   "gva": 103.3
+  },
+  {
+   "date": "2026-10",
    "gva": 103.3
   }
  ],

@@ -19,7 +19,7 @@
    "key": "us",
    "label": "US",
    "_source": "live",
-   "_date": "2026-12-09",
+   "_date": "2026-12-10",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
   },
   {
@@ -7705,7 +7705,7 @@
   {
    "date": "2026-12-10",
    "uk": null,
-   "us": null,
+   "us": 4.93,
    "de": 3.21
   }
  ],

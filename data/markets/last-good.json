@@ -19966,10 +19966,14 @@
 [
 "2026-12-09",
 4.92
+],
+[
+"2026-12-10",
+4.93
 ]
 ],
 "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-"stored": "2026-12-09"
+"stored": "2026-12-11"
 },
 "ftse-100/ftse100": {
 "obs": [
@@ -24960,14 +24964,10 @@
 [
 "2026-12-09",
 10978.2
-],
-[
-"2026-12-10",
-10952.9
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-10"
+"stored": "2026-12-11"
 },
 "gas-price-uk/gas": {
 "obs": [

@@ -12,19 +12,19 @@
    "key": "exports",
    "label": "Exports",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/ikbh/mret"
   },
   {
    "key": "imports",
    "label": "Imports",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/ikbi/mret"
   }
  ],
- "data_through": "2026-09",
- "next_release": "2026-12-11",
+ "data_through": "2026-10",
+ "next_release": "2027-01-15",
  "status": "ok",
  "data": [
   {
@@ -551,6 +551,11 @@
    "date": "2026-09",
    "exports": 83382.0,
    "imports": 88516.0
+  },
+  {
+   "date": "2026-10",
+   "exports": 83120.0,
+   "imports": 88547.0
   }
  ],
  "theme": "blue-amber",

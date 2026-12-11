@@ -1,6 +1,6 @@
 {
 "trade-balance/balance": {
-"next_release": "2026-12-11",
+"next_release": "2027-01-15",
 "obs": [
 [
 "1997-01",
@@ -1429,13 +1429,17 @@
 [
 "2026-09",
 -5134.0
+],
+[
+"2026-10",
+-5427.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/ikbj/mret",
-"stored": "2026-11-12"
+"stored": "2026-12-11"
 },
 "trade-flows/exports": {
-"next_release": "2026-12-11",
+"next_release": "2027-01-15",
 "obs": [
 [
 "1997-01",
@@ -2864,13 +2868,17 @@
 [
 "2026-09",
 83382.0
+],
+[
+"2026-10",
+83120.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/ikbh/mret",
-"stored": "2026-11-12"
+"stored": "2026-12-11"
 },
 "trade-flows/imports": {
-"next_release": "2026-12-11",
+"next_release": "2027-01-15",
 "obs": [
 [
 "1997-01",
@@ -4299,9 +4307,13 @@
 [
 "2026-09",
 88516.0
+],
+[
+"2026-10",
+88547.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/timeseries/ikbi/mret",
-"stored": "2026-11-12"
+"stored": "2026-12-11"
 }
 }

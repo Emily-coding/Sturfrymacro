@@ -14,7 +14,7 @@
    "label": "Recruitment difficulties (Agents, left)",
    "_source": "live",
    "connect": true,
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.bankofengland.co.uk/-/media/boe/files/agents-summary/agentsscores.xlsx"
   },
   {
@@ -26,7 +26,7 @@
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms"
   }
  ],
- "data_through": "2026-10",
+ "data_through": "2026-11",
  "next_release": "2026-12-15",
  "status": "ok",
  "data": [
@@ -1579,6 +1579,11 @@
    "date": "2026-10",
    "recruitment_difficulties": -0.5,
    "vacancies": 690.0
+  },
+  {
+   "date": "2026-11",
+   "recruitment_difficulties": -0.5,
+   "vacancies": null
   }
  ],
  "theme": "blue-amber",

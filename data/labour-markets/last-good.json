@@ -5146,10 +5146,14 @@
 [
 "2026-10",
 -0.5
+],
+[
+"2026-11",
+-0.5
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/-/media/boe/files/agents-summary/agentsscores.xlsx",
-"stored": "2026-11-11"
+"stored": "2026-12-12"
 },
 "hiring-vacancies-agents/vacancies": {
 "next_release": "2026-12-15",

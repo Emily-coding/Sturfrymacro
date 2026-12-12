@@ -5,14 +5,14 @@
   {
    "slug": "bond-yields-10y",
    "title": "10-year government bond yields",
-   "data_through": "2026-12-10",
+   "data_through": "2026-12-11",
    "next_release": null,
    "status": "ok"
   },
   {
    "slug": "bank-rate",
    "title": "Bank Rate",
-   "data_through": "2026-12-09",
+   "data_through": "2026-12-10",
    "next_release": null,
    "status": "ok"
   },
@@ -40,7 +40,7 @@
   {
    "slug": "sterling",
    "title": "Sterling exchange rates",
-   "data_through": "2026-12-09",
+   "data_through": "2026-12-10",
    "next_release": null,
    "status": "ok"
   }

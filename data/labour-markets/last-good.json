@@ -1,6 +1,6 @@
 {
 "beveridge-curve/openings_rate": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-06",
@@ -708,7 +708,7 @@
 ],
 [
 "2016-02",
-2.454
+2.455
 ],
 [
 "2016-03",
@@ -912,11 +912,11 @@
 ],
 [
 "2020-05",
-1.526
+1.525
 ],
 [
 "2020-06",
-1.108
+1.107
 ],
 [
 "2020-07",
@@ -972,7 +972,7 @@
 ],
 [
 "2021-08",
-3.343
+3.342
 ],
 [
 "2021-09",
@@ -1032,15 +1032,15 @@
 ],
 [
 "2022-11",
-3.55
+3.551
 ],
 [
 "2022-12",
-3.451
+3.452
 ],
 [
 "2023-01",
-3.356
+3.357
 ],
 [
 "2023-02",
@@ -1064,11 +1064,11 @@
 ],
 [
 "2023-07",
-3.081
+3.08
 ],
 [
 "2023-08",
-3.023
+3.022
 ],
 [
 "2023-09",
@@ -1080,15 +1080,15 @@
 ],
 [
 "2023-11",
-2.875
+2.876
 ],
 [
 "2023-12",
-2.791
+2.792
 ],
 [
 "2024-01",
-2.751
+2.752
 ],
 [
 "2024-02",
@@ -1112,7 +1112,7 @@
 ],
 [
 "2024-07",
-2.621
+2.62
 ],
 [
 "2024-08",
@@ -1128,11 +1128,11 @@
 ],
 [
 "2024-11",
-2.446
+2.447
 ],
 [
 "2024-12",
-2.428
+2.429
 ],
 [
 "2025-01",
@@ -1148,15 +1148,15 @@
 ],
 [
 "2025-04",
-2.292
+2.291
 ],
 [
 "2025-05",
-2.232
+2.231
 ],
 [
 "2025-06",
-2.21
+2.209
 ],
 [
 "2025-07",
@@ -1164,51 +1164,51 @@
 ],
 [
 "2025-08",
-2.235
+2.236
 ],
 [
 "2025-09",
-2.207
+2.208
 ],
 [
 "2025-10",
-2.199
+2.201
 ],
 [
 "2025-11",
-2.209
+2.218
 ],
 [
 "2025-12",
-2.234
+2.238
 ],
 [
 "2026-01",
-2.219
+2.223
 ],
 [
 "2026-02",
-2.192
+2.196
 ],
 [
 "2026-03",
-2.17
+2.175
 ],
 [
 "2026-04",
-2.156
+2.16
 ],
 [
 "2026-05",
-2.147
+2.152
 ],
 [
 "2026-06",
-2.15
+2.156
 ],
 [
 "2026-07",
-2.15
+2.155
 ],
 [
 "2026-08",
@@ -1216,18 +1216,22 @@
 ],
 [
 "2026-09",
-2.109
+2.121
 ],
 [
 "2026-10",
-2.088
+2.106
+],
+[
+"2026-11",
+2.133
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "beveridge-curve/unemployment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -3896,10 +3900,14 @@
 [
 "2026-09",
 4.638
+],
+[
+"2026-10",
+4.65
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "hiring-vacancies-agents/recruitment_difficulties": {
 "obs": [
@@ -5156,7 +5164,7 @@
 "stored": "2026-12-12"
 },
 "hiring-vacancies-agents/vacancies": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-06",
@@ -6332,7 +6340,7 @@
 ],
 [
 "2025-11",
-730.0
+732.0
 ],
 [
 "2025-12",
@@ -6368,22 +6376,26 @@
 ],
 [
 "2026-08",
-708.0
+707.0
 ],
 [
 "2026-09",
-697.0
+700.0
 ],
 [
 "2026-10",
-690.0
+695.0
+],
+[
+"2026-11",
+704.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "lm-rates-16plus/employment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -9052,13 +9064,17 @@
 [
 "2026-09",
 60.9
+],
+[
+"2026-10",
+60.8
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/mgsr/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "lm-rates-16plus/unemployment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -11727,13 +11743,17 @@
 [
 "2026-09",
 4.6
+],
+[
+"2026-10",
+4.7
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "lm-rates/employment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -14402,13 +14422,17 @@
 [
 "2026-09",
 75.4
+],
+[
+"2026-10",
+75.3
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "lm-rates/inactivity": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -17077,13 +17101,17 @@
 [
 "2026-09",
 20.8
+],
+[
+"2026-10",
+20.9
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "pay-growth/awe_private_regular": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-03",
@@ -18312,13 +18340,17 @@
 [
 "2026-09",
 3.1
+],
+[
+"2026-10",
+3.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kaj4/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "pay-growth/awe_total": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-03",
@@ -19546,14 +19578,18 @@
 ],
 [
 "2026-09",
-3.6
+3.7
+],
+[
+"2026-10",
+3.3
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kac3/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "phillips-curve/pay_growth": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-03",
@@ -20782,13 +20818,17 @@
 [
 "2026-09",
 3.1
+],
+[
+"2026-10",
+3.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/timeseries/kaj4/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "phillips-curve/unemployment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -23457,10 +23497,14 @@
 [
 "2026-09",
 4.638
+],
+[
+"2026-10",
+4.65
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "unemployment-g7/can": {
 "obs": [
@@ -26133,7 +26177,7 @@
 "stored": "2026-12-08"
 },
 "unemployment/unemployment": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "1971-03",
@@ -28802,13 +28846,17 @@
 [
 "2026-09",
 4.6
+],
+[
+"2026-10",
+4.7
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 },
 "vacancies/vacancies": {
-"next_release": "2026-12-15",
+"next_release": "2027-01-19",
 "obs": [
 [
 "2001-06",
@@ -29984,7 +30032,7 @@
 ],
 [
 "2025-11",
-730.0
+732.0
 ],
 [
 "2025-12",
@@ -30020,18 +30068,22 @@
 ],
 [
 "2026-08",
-708.0
+707.0
 ],
 [
 "2026-09",
-697.0
+700.0
 ],
 [
 "2026-10",
-690.0
+695.0
+],
+[
+"2026-11",
+704.0
 ]
 ],
 "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms",
-"stored": "2026-11-17"
+"stored": "2026-12-15"
 }
 }

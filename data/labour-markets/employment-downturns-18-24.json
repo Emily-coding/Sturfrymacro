@@ -26,10 +26,10 @@
    "slot": 0
   }
  ],
- "data_through": "2026-10",
+ "data_through": "2026-11",
  "next_release": null,
  "status": "ok",
- "source_url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/realtimeinformationstatisticsreferencetableseasonallyadjusted/current/rtisanov2026.xlsx",
+ "source_url": "https://www.ons.gov.uk/file?uri=/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/realtimeinformationstatisticsreferencetableseasonallyadjusted/current/rtisadec2026.xlsx",
  "data": [
   {
    "date": "0",
@@ -41,66 +41,66 @@
    "date": "1",
    "gfc": 0.58,
    "covid": -3.78,
-   "now": -0.29
+   "now": -0.28
   },
   {
    "date": "2",
    "gfc": -0.33,
-   "covid": -4.66,
-   "now": -0.4
+   "covid": -4.65,
+   "now": -0.39
   },
   {
    "date": "3",
    "gfc": -0.64,
-   "covid": -5.75,
-   "now": -0.39
+   "covid": -5.74,
+   "now": -0.38
   },
   {
    "date": "4",
    "gfc": -1.33,
-   "covid": -7.51,
-   "now": -0.44
+   "covid": -7.49,
+   "now": -0.42
   },
   {
    "date": "5",
    "gfc": -1.11,
-   "covid": -8.48,
-   "now": -0.5
+   "covid": -8.47,
+   "now": -0.48
   },
   {
    "date": "6",
    "gfc": -1.66,
-   "covid": -8.71,
-   "now": -0.39
+   "covid": -8.69,
+   "now": -0.36
   },
   {
    "date": "7",
    "gfc": -1.82,
-   "covid": -8.46,
-   "now": -0.47
+   "covid": -8.44,
+   "now": -0.44
   },
   {
    "date": "8",
    "gfc": -2.02,
-   "covid": -9.16,
-   "now": -0.55
+   "covid": -9.15,
+   "now": -0.51
   },
   {
    "date": "9",
    "gfc": -2.29,
-   "covid": -8.94,
-   "now": -0.63
+   "covid": -8.92,
+   "now": -0.6
   },
   {
    "date": "10",
    "gfc": -3.73,
-   "covid": -8.98,
-   "now": -0.77
+   "covid": -8.96,
+   "now": -0.75
   },
   {
    "date": "11",
    "gfc": -4.92,
-   "covid": -9.1,
+   "covid": -9.09,
    "now": -0.76
   },
   {
@@ -112,170 +112,176 @@
   {
    "date": "13",
    "gfc": -6.52,
-   "covid": -8.56,
+   "covid": -8.55,
    "now": -1.01
   },
   {
    "date": "14",
    "gfc": -6.61,
-   "covid": -6.63,
-   "now": -1.25
+   "covid": -6.62,
+   "now": -1.24
   },
   {
    "date": "15",
    "gfc": -7.44,
-   "covid": -4.63,
-   "now": -1.27
+   "covid": -4.62,
+   "now": -1.26
   },
   {
    "date": "16",
    "gfc": -7.24,
-   "covid": -3.51,
-   "now": -1.24
+   "covid": -3.5,
+   "now": -1.19
   },
   {
    "date": "17",
    "gfc": -8.18,
-   "covid": -2.29,
-   "now": -1.33
+   "covid": -2.28,
+   "now": -1.32
   },
   {
    "date": "18",
    "gfc": -9.15,
-   "covid": -1.73,
+   "covid": -1.71,
    "now": -1.41
   },
   {
    "date": "19",
    "gfc": -8.68,
-   "covid": -1.68,
-   "now": -1.5
+   "covid": -1.67,
+   "now": -1.49
   },
   {
    "date": "20",
    "gfc": -8.4,
-   "covid": -1.27,
+   "covid": -1.26,
    "now": -1.71
   },
   {
    "date": "21",
    "gfc": -8.87,
-   "covid": -1.07,
+   "covid": -1.06,
    "now": -2.0
   },
   {
    "date": "22",
    "gfc": -8.74,
-   "covid": -0.94,
-   "now": -1.7
+   "covid": -0.92,
+   "now": -1.71
   },
   {
    "date": "23",
    "gfc": -8.63,
-   "covid": -0.14,
-   "now": -1.65
+   "covid": -0.13,
+   "now": -1.67
   },
   {
    "date": "24",
    "gfc": -7.8,
-   "covid": 0.36,
-   "now": -1.72
+   "covid": 0.37,
+   "now": -1.74
   },
   {
    "date": "25",
    "gfc": -7.52,
-   "covid": 0.27,
-   "now": -1.73
+   "covid": 0.29,
+   "now": -1.75
   },
   {
    "date": "26",
    "gfc": -7.49,
-   "covid": 0.19,
-   "now": -1.69
+   "covid": 0.22,
+   "now": -1.67
   },
   {
    "date": "27",
    "gfc": -6.52,
-   "covid": 0.13,
+   "covid": 0.15,
    "now": -1.63
   },
   {
    "date": "28",
    "gfc": -6.58,
-   "covid": 0.21,
-   "now": -1.61
+   "covid": 0.22,
+   "now": -1.53
   },
   {
    "date": "29",
    "gfc": -5.83,
-   "covid": 0.15,
-   "now": -1.58
+   "covid": 0.16,
+   "now": -1.55
   },
   {
    "date": "30",
    "gfc": -6.88,
-   "covid": 0.11,
+   "covid": 0.13,
    "now": -1.5
   },
   {
    "date": "31",
    "gfc": -8.21,
-   "covid": 0.07,
-   "now": -1.42
+   "covid": 0.09,
+   "now": -1.41
   },
   {
    "date": "32",
    "gfc": -7.52,
-   "covid": 0.2,
-   "now": -1.48
+   "covid": 0.21,
+   "now": -1.47
   },
   {
    "date": "33",
    "gfc": -7.19,
-   "covid": 0.16,
-   "now": -1.48
+   "covid": 0.17,
+   "now": -1.46
   },
   {
    "date": "34",
    "gfc": -7.11,
    "covid": 0.08,
-   "now": -1.1
+   "now": -0.99
   },
   {
    "date": "35",
    "gfc": -7.46,
-   "covid": 0.28,
-   "now": -1.04
+   "covid": 0.29,
+   "now": -0.95
   },
   {
    "date": "36",
    "gfc": -7.33,
    "covid": 0.45,
-   "now": -0.95
+   "now": -0.86
   },
   {
    "date": "37",
    "gfc": -6.97,
-   "covid": 0.39,
-   "now": -0.92
+   "covid": 0.4,
+   "now": -0.82
   },
   {
    "date": "38",
    "gfc": -7.02,
    "covid": 0.33,
-   "now": -1.05
+   "now": -0.95
   },
   {
    "date": "39",
    "gfc": -8.07,
    "covid": 0.57,
-   "now": -0.53
+   "now": -0.54
   },
   {
    "date": "40",
    "gfc": -8.6,
-   "covid": 0.28,
-   "now": 0.06
+   "covid": 0.29,
+   "now": -0.24
+  },
+  {
+   "date": "41",
+   "gfc": -9.21,
+   "covid": 0.18,
+   "now": 0.24
   }
  ],
  "theme": "blue-amber",

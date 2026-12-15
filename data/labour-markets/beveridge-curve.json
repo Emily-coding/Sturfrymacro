@@ -15,19 +15,19 @@
    "label": "Unemployment rate",
    "_source": "live",
    "axis": "x",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsc/lms"
   },
   {
    "key": "openings_rate",
    "label": "Job openings rate",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms"
   }
  ],
- "data_through": "2026-10",
- "next_release": "2026-12-15",
+ "data_through": "2026-11",
+ "next_release": "2027-01-19",
  "status": "ok",
  "data": [
   {
@@ -938,7 +938,7 @@
   {
    "date": "2016-02",
    "unemployment": 5.105,
-   "openings_rate": 2.454
+   "openings_rate": 2.455
   },
   {
    "date": "2016-03",
@@ -1193,12 +1193,12 @@
   {
    "date": "2020-05",
    "unemployment": 4.128,
-   "openings_rate": 1.526
+   "openings_rate": 1.525
   },
   {
    "date": "2020-06",
    "unemployment": 4.08,
-   "openings_rate": 1.108
+   "openings_rate": 1.107
   },
   {
    "date": "2020-07",
@@ -1268,7 +1268,7 @@
   {
    "date": "2021-08",
    "unemployment": 4.523,
-   "openings_rate": 3.343
+   "openings_rate": 3.342
   },
   {
    "date": "2021-09",
@@ -1343,17 +1343,17 @@
   {
    "date": "2022-11",
    "unemployment": 3.867,
-   "openings_rate": 3.55
+   "openings_rate": 3.551
   },
   {
    "date": "2022-12",
    "unemployment": 3.919,
-   "openings_rate": 3.451
+   "openings_rate": 3.452
   },
   {
    "date": "2023-01",
    "unemployment": 3.872,
-   "openings_rate": 3.356
+   "openings_rate": 3.357
   },
   {
    "date": "2023-02",
@@ -1383,12 +1383,12 @@
   {
    "date": "2023-07",
    "unemployment": 4.359,
-   "openings_rate": 3.081
+   "openings_rate": 3.08
   },
   {
    "date": "2023-08",
    "unemployment": 4.281,
-   "openings_rate": 3.023
+   "openings_rate": 3.022
   },
   {
    "date": "2023-09",
@@ -1403,17 +1403,17 @@
   {
    "date": "2023-11",
    "unemployment": 3.951,
-   "openings_rate": 2.875
+   "openings_rate": 2.876
   },
   {
    "date": "2023-12",
    "unemployment": 3.859,
-   "openings_rate": 2.791
+   "openings_rate": 2.792
   },
   {
    "date": "2024-01",
    "unemployment": 4.076,
-   "openings_rate": 2.751
+   "openings_rate": 2.752
   },
   {
    "date": "2024-02",
@@ -1443,7 +1443,7 @@
   {
    "date": "2024-07",
    "unemployment": 4.242,
-   "openings_rate": 2.621
+   "openings_rate": 2.62
   },
   {
    "date": "2024-08",
@@ -1463,12 +1463,12 @@
   {
    "date": "2024-11",
    "unemployment": 4.41,
-   "openings_rate": 2.446
+   "openings_rate": 2.447
   },
   {
    "date": "2024-12",
    "unemployment": 4.381,
-   "openings_rate": 2.428
+   "openings_rate": 2.429
   },
   {
    "date": "2025-01",
@@ -1488,17 +1488,17 @@
   {
    "date": "2025-04",
    "unemployment": 4.641,
-   "openings_rate": 2.292
+   "openings_rate": 2.291
   },
   {
    "date": "2025-05",
    "unemployment": 4.688,
-   "openings_rate": 2.232
+   "openings_rate": 2.231
   },
   {
    "date": "2025-06",
    "unemployment": 4.691,
-   "openings_rate": 2.21
+   "openings_rate": 2.209
   },
   {
    "date": "2025-07",
@@ -1508,62 +1508,62 @@
   {
    "date": "2025-08",
    "unemployment": 4.833,
-   "openings_rate": 2.235
+   "openings_rate": 2.236
   },
   {
    "date": "2025-09",
    "unemployment": 4.966,
-   "openings_rate": 2.207
+   "openings_rate": 2.208
   },
   {
    "date": "2025-10",
    "unemployment": 5.071,
-   "openings_rate": 2.199
+   "openings_rate": 2.201
   },
   {
    "date": "2025-11",
    "unemployment": 5.071,
-   "openings_rate": 2.209
+   "openings_rate": 2.218
   },
   {
    "date": "2025-12",
    "unemployment": 5.19,
-   "openings_rate": 2.234
+   "openings_rate": 2.238
   },
   {
    "date": "2026-01",
    "unemployment": 5.155,
-   "openings_rate": 2.219
+   "openings_rate": 2.223
   },
   {
    "date": "2026-02",
    "unemployment": 4.922,
-   "openings_rate": 2.192
+   "openings_rate": 2.196
   },
   {
    "date": "2026-03",
    "unemployment": 4.995,
-   "openings_rate": 2.17
+   "openings_rate": 2.175
   },
   {
    "date": "2026-04",
    "unemployment": 4.887,
-   "openings_rate": 2.156
+   "openings_rate": 2.16
   },
   {
    "date": "2026-05",
    "unemployment": 4.857,
-   "openings_rate": 2.147
+   "openings_rate": 2.152
   },
   {
    "date": "2026-06",
    "unemployment": 4.889,
-   "openings_rate": 2.15
+   "openings_rate": 2.156
   },
   {
    "date": "2026-07",
    "unemployment": 4.904,
-   "openings_rate": 2.15
+   "openings_rate": 2.155
   },
   {
    "date": "2026-08",
@@ -1573,86 +1573,91 @@
   {
    "date": "2026-09",
    "unemployment": 4.638,
-   "openings_rate": 2.109
+   "openings_rate": 2.121
   },
   {
    "date": "2026-10",
+   "unemployment": 4.65,
+   "openings_rate": 2.106
+  },
+  {
+   "date": "2026-11",
    "unemployment": null,
-   "openings_rate": 2.088
+   "openings_rate": 2.133
   }
  ],
  "trend": [
   [
    3.599,
-   3.091
+   3.088
   ],
   [
    3.724,
-   3.003
+   3.001
   ],
   [
    3.848,
-   2.921
+   2.919
   ],
   [
    3.973,
-   2.844
+   2.842
   ],
   [
    4.098,
-   2.772
+   2.77
   ],
   [
    4.223,
-   2.704
+   2.702
   ],
   [
    4.347,
-   2.64
+   2.638
   ],
   [
    4.472,
-   2.579
+   2.578
   ],
   [
    4.597,
-   2.522
+   2.521
   ],
   [
    4.721,
-   2.468
+   2.467
   ],
   [
    4.846,
-   2.416
+   2.415
   ],
   [
    4.971,
-   2.368
+   2.367
   ],
   [
    5.096,
-   2.321
+   2.32
   ],
   [
    5.22,
-   2.277
+   2.276
   ],
   [
    5.345,
-   2.235
+   2.234
   ],
   [
    5.47,
-   2.195
+   2.194
   ],
   [
    5.594,
-   2.156
+   2.155
   ],
   [
    5.719,
-   2.12
+   2.119
   ],
   [
    5.844,
@@ -1660,7 +1665,7 @@
   ],
   [
    5.969,
-   2.051
+   2.05
   ],
   [
    6.093,
@@ -1676,7 +1681,7 @@
   ],
   [
    6.468,
-   1.929
+   1.928
   ],
   [
    6.592,
@@ -1684,7 +1689,7 @@
   ],
   [
    6.717,
-   1.875
+   1.874
   ],
   [
    6.842,
@@ -1696,11 +1701,11 @@
   ],
   [
    7.091,
-   1.801
+   1.8
   ],
   [
    7.216,
-   1.778
+   1.777
   ],
   [
    7.341,

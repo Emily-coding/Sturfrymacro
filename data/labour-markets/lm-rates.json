@@ -12,19 +12,19 @@
    "key": "employment",
    "label": "Employment rate",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/lf24/lms"
   },
   {
    "key": "inactivity",
    "label": "Inactivity rate",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/economicinactivity/timeseries/lf2s/lms"
   }
  ],
- "data_through": "2026-09",
- "next_release": "2026-12-15",
+ "data_through": "2026-10",
+ "next_release": "2027-01-19",
  "status": "ok",
  "data": [
   {
@@ -731,6 +731,11 @@
    "date": "2026-09",
    "employment": 75.4,
    "inactivity": 20.8
+  },
+  {
+   "date": "2026-10",
+   "employment": 75.3,
+   "inactivity": 20.9
   }
  ],
  "theme": "blue-amber",

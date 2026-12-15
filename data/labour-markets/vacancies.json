@@ -12,12 +12,12 @@
    "key": "vacancies",
    "label": "Vacancies",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/timeseries/ap2y/lms"
   }
  ],
- "data_through": "2026-10",
- "next_release": "2026-12-15",
+ "data_through": "2026-11",
+ "next_release": "2027-01-19",
  "status": "ok",
  "data": [
   {
@@ -542,7 +542,7 @@
   },
   {
    "date": "2025-11",
-   "vacancies": 730.0
+   "vacancies": 732.0
   },
   {
    "date": "2025-12",
@@ -578,15 +578,19 @@
   },
   {
    "date": "2026-08",
-   "vacancies": 708.0
+   "vacancies": 707.0
   },
   {
    "date": "2026-09",
-   "vacancies": 697.0
+   "vacancies": 700.0
   },
   {
    "date": "2026-10",
-   "vacancies": 690.0
+   "vacancies": 695.0
+  },
+  {
+   "date": "2026-11",
+   "vacancies": 704.0
   }
  ],
  "theme": "blue-amber",

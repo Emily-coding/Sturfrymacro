@@ -12,12 +12,12 @@
    "key": "unemployment",
    "label": "Unemployment rate",
    "_source": "live",
-   "_date": "2026-09",
+   "_date": "2026-10",
    "source_url": "https://www.ons.gov.uk/employmentandlabourmarket/peoplenotinwork/unemployment/timeseries/mgsx/lms"
   }
  ],
- "data_through": "2026-09",
- "next_release": "2026-12-15",
+ "data_through": "2026-10",
+ "next_release": "2027-01-19",
  "status": "ok",
  "data": [
   {
@@ -583,6 +583,10 @@
   {
    "date": "2026-09",
    "unemployment": 4.6
+  },
+  {
+   "date": "2026-10",
+   "unemployment": 4.7
   }
  ],
  "theme": "blue-amber",

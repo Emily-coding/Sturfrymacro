@@ -12,11 +12,11 @@
    "key": "ftse100",
    "label": "FTSE 100",
    "_source": "live",
-   "_date": "2026-12-11",
+   "_date": "2026-12-14",
    "source_url": "https://finance.yahoo.com/quote/%5EFTSE/"
   }
  ],
- "data_through": "2026-12-11",
+ "data_through": "2026-12-14",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -5015,6 +5015,10 @@
   {
    "date": "2026-12-11",
    "ftse100": 10790.9
+  },
+  {
+   "date": "2026-12-14",
+   "ftse100": 10757.7
   }
  ],
  "theme": "blue-amber",

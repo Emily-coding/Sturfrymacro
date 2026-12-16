@@ -4996,10 +4996,14 @@
 [
 "2026-12-11",
 4.0
+],
+[
+"2026-12-14",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "bond-yields-10y/de": {
 "obs": [
@@ -10054,10 +10058,14 @@
 [
 "2026-12-14",
 3.16
+],
+[
+"2026-12-15",
+3.14
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "bond-yields-10y/uk": {
 "obs": [
@@ -15052,10 +15060,14 @@
 [
 "2026-12-10",
 5.0741
+],
+[
+"2026-12-11",
+4.9878
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "bond-yields-10y/us": {
 "obs": [
@@ -20002,10 +20014,14 @@
 [
 "2026-12-14",
 4.86
+],
+[
+"2026-12-15",
+4.84
 ]
 ],
 "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "ftse-100/ftse100": {
 "obs": [
@@ -40176,10 +40192,14 @@
 [
 "2026-12-11",
 1.1984
+],
+[
+"2026-12-14",
+1.1973
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "sterling/usd": {
 "obs": [
@@ -45178,9 +45198,13 @@
 [
 "2026-12-11",
 1.2926
+],
+[
+"2026-12-14",
+1.2859
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 }
 }

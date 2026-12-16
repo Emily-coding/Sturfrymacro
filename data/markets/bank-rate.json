@@ -12,11 +12,11 @@
    "key": "bank_rate",
    "label": "Bank Rate",
    "_source": "live",
-   "_date": "2026-12-14",
+   "_date": "2026-12-15",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/"
   }
  ],
- "data_through": "2026-12-14",
+ "data_through": "2026-12-15",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -5018,6 +5018,10 @@
   },
   {
    "date": "2026-12-14",
+   "bank_rate": 4.0
+  },
+  {
+   "date": "2026-12-15",
    "bank_rate": 4.0
   }
  ],

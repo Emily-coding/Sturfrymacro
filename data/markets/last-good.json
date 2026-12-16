@@ -5000,6 +5000,10 @@
 [
 "2026-12-14",
 4.0
+],
+[
+"2026-12-15",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
@@ -10062,6 +10066,10 @@
 [
 "2026-12-15",
 3.14
+],
+[
+"2026-12-16",
+3.14
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
@@ -15064,6 +15072,10 @@
 [
 "2026-12-11",
 4.9878
+],
+[
+"2026-12-14",
+4.9753
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
@@ -25024,10 +25036,18 @@
 [
 "2026-12-14",
 10757.7
+],
+[
+"2026-12-15",
+10604.9
+],
+[
+"2026-12-16",
+10496.61
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-15"
+"stored": "2026-12-16"
 },
 "gas-price-uk/gas": {
 "obs": [
@@ -40196,6 +40216,10 @@
 [
 "2026-12-14",
 1.1973
+],
+[
+"2026-12-15",
+1.1947
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
@@ -45202,6 +45226,10 @@
 [
 "2026-12-14",
 1.2859
+],
+[
+"2026-12-15",
+1.2841
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",

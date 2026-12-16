@@ -26,8 +26,8 @@
    "slot": 1
   }
  ],
- "data_through": "2026-10",
- "next_release": "16 December 2026",
+ "data_through": "2026-11",
+ "next_release": "20 January 2027",
  "status": "ok",
  "data": [
   {
@@ -165,36 +165,40 @@
   {
    "date": "2026-10",
    "cpi": 3.6,
-   "stif": 3.6,
    "boe": 3.7
   },
   {
    "date": "2026-11",
-   "stif": 3.7,
+   "cpi": 3.6,
+   "stif": 3.6,
    "boe": 3.8
   },
   {
    "date": "2026-12",
-   "stif": 3.3,
+   "stif": 3.2,
    "boe": 3.8
   },
   {
    "date": "2027-01",
-   "stif": 3.7,
+   "stif": 3.6,
    "boe": 4.3
   },
   {
    "date": "2027-02",
-   "stif": 3.8,
+   "stif": 3.7,
    "boe": 4.5
   },
   {
    "date": "2027-03",
-   "stif": 3.5,
+   "stif": 3.4,
    "boe": 4.4
   },
   {
    "date": "2027-04",
+   "stif": 3.3
+  },
+  {
+   "date": "2027-05",
    "stif": 3.4
   }
  ],

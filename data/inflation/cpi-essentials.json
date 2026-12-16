@@ -12,26 +12,26 @@
    "key": "food",
    "label": "Food and non-alcoholic drinks",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g8/mm23"
   },
   {
    "key": "energy",
    "label": "Household energy",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7gt/mm23"
   },
   {
    "key": "fuels",
    "label": "Motor fuels",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7io/mm23"
   }
  ],
- "data_through": "2026-10",
- "next_release": "2026-12-16",
+ "data_through": "2026-11",
+ "next_release": "2027-01-20",
  "status": "ok",
  "data": [
   {
@@ -885,6 +885,12 @@
    "food": 0.9,
    "energy": 7.8,
    "fuels": 33.2
+  },
+  {
+   "date": "2026-11",
+   "food": 1.5,
+   "energy": 7.9,
+   "fuels": 27.8
   }
  ],
  "theme": "blue-amber",

@@ -1,6 +1,6 @@
 {
 "cpi-essentials/energy": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -1817,13 +1817,17 @@
 [
 "2026-10",
 7.8
+],
+[
+"2026-11",
+7.9
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7gt/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-essentials/food": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -3640,13 +3644,17 @@
 [
 "2026-10",
 0.9
+],
+[
+"2026-11",
+1.5
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g8/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-essentials/fuels": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -5463,10 +5471,14 @@
 [
 "2026-10",
 33.2
+],
+[
+"2026-11",
+27.8
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7io/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-essentials/rents": {
 "next_release": "2026-11-18",
@@ -9107,7 +9119,7 @@
 "stored": "2026-11-11"
 },
 "cpi-goods-services/food": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -10924,13 +10936,17 @@
 [
 "2026-10",
 0.9
+],
+[
+"2026-11",
+1.5
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g8/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-goods-services/goods": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -12747,13 +12763,17 @@
 [
 "2026-10",
 3.5
+],
+[
+"2026-11",
+3.4
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7nm/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-goods-services/services": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -14570,13 +14590,17 @@
 [
 "2026-10",
 3.7
+],
+[
+"2026-11",
+3.7
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7nn/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-headline/core": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -16393,13 +16417,17 @@
 [
 "2026-10",
 2.8
+],
+[
+"2026-11",
+2.8
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/dko8/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-headline/cpi": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -18216,13 +18244,17 @@
 [
 "2026-10",
 3.6
+],
+[
+"2026-11",
+3.6
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/d7g7/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 },
 "cpi-headline/cpih": {
-"next_release": "2026-12-16",
+"next_release": "2027-01-20",
 "obs": [
 [
 "1989-01",
@@ -20039,9 +20071,13 @@
 [
 "2026-10",
 3.7
+],
+[
+"2026-11",
+3.6
 ]
 ],
 "source_url": "https://www.ons.gov.uk/economy/inflationandpriceindices/timeseries/l55o/mm23",
-"stored": "2026-11-18"
+"stored": "2026-12-16"
 }
 }

@@ -1,4 +1,4 @@
-wave,breakdown,Industry/Size band,"Yes, the business was able to get the materials, goods or services it needed","Yes, but the business had to change suppliers or find alternative solutions","No, the business was not able to get the materials, goods or services needed",Not applicable
+wave,breakdown,Industry/Size Band,"Yes, the business was able to get the materials, goods or services it needed","Yes, but the business had to change suppliers or find alternative solutions","No, the business was not able to get the materials, goods or services needed",Not applicable
 7,Currently trading,,43.4,19.2,9.2,28.1
 8,Currently trading,,52.3,12.4,8.1,27.2
 9,Currently trading,,46.4,15.4,8.4,29.7
@@ -157,3 +157,5 @@ wave,breakdown,Industry/Size band,"Yes, the business was able to get the materia
 166,Not permanently stopped trading,,52.1,7.5,3.2,37.2
 168,Currently trading,,56.1,5.7,3.2,34.9
 168,Not permanently stopped trading,,54.6,5.7,3.1,36.6
+170,Currently trading,,55.6,5.9,2.5,36.0
+170,Not permanently stopped trading,,53.9,5.9,2.4,37.7

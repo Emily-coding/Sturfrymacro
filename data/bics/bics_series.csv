@@ -1379,6 +1379,25 @@ worker_shortage,labour,Businesses experiencing a shortage of workers,share,count
 worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,169,2026-10-01,2026-10-31,industry,Real estate activities,7.3,1
 worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,169,2026-10-01,2026-10-31,industry,Transportation and storage,6.4,1
 worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,169,2026-10-01,2026-10-31,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,5.8,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,0 - 9,6.6,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,10 - 49,16.4,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,100 - 249,14.5,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,250 +,11.2,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,50 - 99,14.9,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Accommodation and food service activities,12.3,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Administrative and support service activities,10.0,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,total,All businesses,7.6,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,size,All size bands excluding 0 - 9,16.1,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,"Arts, entertainment and recreation",4.1,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Construction,12.6,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Education,17.4,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Human health and social work activities,11.0,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Information and communication,3.1,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Manufacturing,6.7,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Other service activities,5.5,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,"Professional, scientific and technical activities",4.5,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Transportation and storage,1.3,1
+worker_shortage,labour,Businesses experiencing a shortage of workers,share,count,170,2026-11-01,2026-11-30,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,7.4,1
 worker_shortage_10plus,labour,Businesses experiencing a shortage of workers (10+ employees),share,count,42,2021-10-04,2021-10-31,industry,Accommodation and food service activities,59.8,1
 worker_shortage_10plus,labour,Businesses experiencing a shortage of workers (10+ employees),share,count,42,2021-10-04,2021-10-31,industry,Administrative and support service activities,40.7,1
 worker_shortage_10plus,labour,Businesses experiencing a shortage of workers (10+ employees),share,count,42,2021-10-04,2021-10-31,total,All businesses,36.5,1
@@ -3511,6 +3530,24 @@ recruitment_difficulty,labour,Businesses with difficulty recruiting employees,sh
 recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,169,2026-10-01,2026-10-31,industry,"Professional, scientific and technical activities",5.4,1
 recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,169,2026-10-01,2026-10-31,industry,Transportation and storage,1.7,1
 recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,169,2026-10-01,2026-10-31,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,5.5,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,0 - 9,5.4,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,10 - 49,14.8,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,100 - 249,16.4,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,250 +,12.1,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,50 - 99,16.6,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Accommodation and food service activities,12.2,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Administrative and support service activities,9.8,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,total,All businesses,6.4,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,size,All size bands excluding 0 - 9,15.0,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,"Arts, entertainment and recreation",2.9,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Construction,11.5,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Education,6.5,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Human health and social work activities,9.8,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Manufacturing,4.1,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Other service activities,4.8,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,"Professional, scientific and technical activities",3.3,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Transportation and storage,1.3,1
+recruitment_difficulty,labour,Businesses with difficulty recruiting employees,share,count,170,2026-11-01,2026-11-30,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,6.8,1
 recruit_type_skilled_2021_23,labour,"Hard to recruit: skilled, manual or technical employees (% of firms with difficulties, 2021-23)",share,count,55,2022-03-01,2022-03-31,size,0 - 9,55.0,1
 recruit_type_skilled_2021_23,labour,"Hard to recruit: skilled, manual or technical employees (% of firms with difficulties, 2021-23)",share,count,55,2022-03-01,2022-03-31,size,10 - 49,40.6,1
 recruit_type_skilled_2021_23,labour,"Hard to recruit: skilled, manual or technical employees (% of firms with difficulties, 2021-23)",share,count,55,2022-03-01,2022-03-31,size,100 - 249,44.6,1
@@ -6306,6 +6343,24 @@ employee_expectations_net,labour,"Expected number of employees, net balance (inc
 employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,168,2026-10-01,2026-10-31,industry,Other service activities,-0.7,1
 employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,168,2026-10-01,2026-10-31,industry,"Professional, scientific and technical activities",-0.4,1
 employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,168,2026-10-01,2026-10-31,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,-1.4,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,0 - 9,-3.3,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,10 - 49,-4.5,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,100 - 249,1.6,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,250 +,2.9,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,50 - 99,1.7,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Accommodation and food service activities,-11.7,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Administrative and support service activities,-3.2,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,total,All businesses,-3.3,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,size,All size bands excluding 0 - 9,-3.4,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,"Arts, entertainment and recreation",3.9,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Construction,-11.0,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Education,0.8,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Human health and social work activities,-4.5,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Information and communication,-2.8,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Manufacturing,-2.2,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,"Professional, scientific and technical activities",3.2,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Real estate activities,-0.9,1
+employee_expectations_net,labour,"Expected number of employees, net balance (increase minus decrease)",net,count,170,2026-11-01,2026-11-30,industry,Wholesale and retail trade; repair of motor vehicles and motorcycles,-2.1,1
 hourly_wages_net,labour,"Hourly wages vs previous month, net balance (increased minus decreased)",net,count,61,2022-06-01,2022-06-30,size,0 - 9,6.0,1
 hourly_wages_net,labour,"Hourly wages vs previous month, net balance (increased minus decreased)",net,count,61,2022-06-01,2022-06-30,size,50 - 99,23.0,1
 hourly_wages_net,labour,"Hourly wages vs previous month, net balance (increased minus decreased)",net,count,61,2022-06-01,2022-06-30,industry,Accommodation and food service activities,18.7,1

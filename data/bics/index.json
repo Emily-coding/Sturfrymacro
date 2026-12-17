@@ -1,16 +1,16 @@
 {
  "category": "bics",
  "title": "Business Insights and Conditions Survey",
- "latest_published": 169,
+ "latest_published": 170,
  "series": [
   {
    "id": "worker_shortage",
    "topic": "labour",
    "title": "Businesses experiencing a shortage of workers",
-   "n_waves": 70,
+   "n_waves": 71,
    "first": "2021-10-31",
-   "data_through": "2026-10-31",
-   "latest_total": 9.6,
+   "data_through": "2026-11-30",
+   "latest_total": 7.6,
    "versions": 1
   },
   {
@@ -27,10 +27,10 @@
    "id": "recruitment_difficulty",
    "topic": "labour",
    "title": "Businesses with difficulty recruiting employees",
-   "n_waves": 60,
+   "n_waves": 61,
    "first": "2022-03-31",
-   "data_through": "2026-10-31",
-   "latest_total": 6.7,
+   "data_through": "2026-11-30",
+   "latest_total": 6.4,
    "versions": 1
   },
   {
@@ -217,10 +217,10 @@
    "id": "employee_expectations_net",
    "topic": "labour",
    "title": "Expected number of employees, net balance (increase minus decrease)",
-   "n_waves": 56,
+   "n_waves": 57,
    "first": "2022-03-31",
-   "data_through": "2026-10-31",
-   "latest_total": -2.8,
+   "data_through": "2026-11-30",
+   "latest_total": -3.3,
    "versions": 1
   },
   {

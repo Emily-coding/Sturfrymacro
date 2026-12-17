@@ -26,7 +26,7 @@
    "question": "What are your business\u2019s expectations for the number of employees in [month] [year]?",
    "population": "As a percentage of businesses not permanently stopped trading",
    "weighting": "count",
-   "waves_used": "55-168 (56)"
+   "waves_used": "55-170 (57)"
   }
  ],
  "version_breaks": [],
@@ -137,7 +137,7 @@
    "group": "industry"
   }
  ],
- "data_through": "2026-10-31",
+ "data_through": "2026-11-30",
  "status": "ok",
  "data": [
   {
@@ -1362,6 +1362,28 @@
    "other-service-activities": -0.7,
    "professional-scientific-and-technical-activities": -0.4,
    "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": -1.4
+  },
+  {
+   "date": "2026-11-30",
+   "wave": 170,
+   "0-9": -3.3,
+   "10-49": -4.5,
+   "100-249": 1.6,
+   "250": 2.9,
+   "50-99": 1.7,
+   "accommodation-and-food-service-activities": -11.7,
+   "administrative-and-support-service-activities": -3.2,
+   "all-businesses": -3.3,
+   "all-size-bands-excluding-0-9": -3.4,
+   "arts-entertainment-and-recreation": 3.9,
+   "construction": -11.0,
+   "education": 0.8,
+   "human-health-and-social-work-activities": -4.5,
+   "information-and-communication": -2.8,
+   "manufacturing": -2.2,
+   "professional-scientific-and-technical-activities": 3.2,
+   "real-estate-activities": -0.9,
+   "wholesale-and-retail-trade-repair-of-motor-vehicles-and-motorcycles": -2.1
   }
  ]
 }

@@ -3505,17 +3505,12 @@
       "decimals": 1,
       "items": [
        {
-        "who": "OBR profile (March 2026 EFO)",
+        "who": "OBR profile (October 2026 EFO)",
         "colour": "#27AB83",
-        "value": 108.0
-       },
-       {
-        "who": "October 2026 EFO (our rough profile)",
-        "colour": "#102A43",
-        "value": 114.9
+        "value": 116.3
        }
       ],
-      "note": "Actual £111.3bn: £3.2bn above the March 2026 profile (receipts £9.0bn above, spending £12.2bn above); £3.6bn below our rough profile for the October 2026 forecast."
+      "note": "Actual £111.3bn: £5.0bn below the October 2026 profile (receipts £0.9bn above, spending £4.1bn below)."
      },
      {
       "card": "Whole year",
@@ -3525,13 +3520,8 @@
       "decimals": 1,
       "items": [
        {
-        "who": "March 2026 EFO",
-        "colour": "#27AB83",
-        "value": 115.5
-       },
-       {
         "who": "October 2026 EFO",
-        "colour": "#102A43",
+        "colour": "#27AB83",
         "value": 133.2
        }
       ]
@@ -3637,118 +3627,63 @@
        ]
       },
       {
-       "name": "OBR profile (March 2026 EFO)",
+       "name": "OBR profile (October 2026 EFO)",
        "kind": "forecast",
        "colour": "#27AB83",
        "data": [
         [
          "2026-04",
-         20.94
+         22.85
         ],
         [
          "2026-05",
-         38.61
+         41.65
         ],
         [
          "2026-06",
-         54.87
+         54.57
         ],
         [
          "2026-07",
-         54.38
+         54.8
         ],
         [
          "2026-08",
-         69.16
+         71.05
         ],
         [
          "2026-09",
-         91.8
+         97.28
         ],
         [
          "2026-10",
-         108.05
+         116.33
         ],
         [
          "2026-11",
-         121.36
+         125.58
         ],
         [
          "2026-12",
-         131.16
+         143.01
         ],
         [
          "2027-01",
-         96.91
+         108.99
         ],
         [
          "2027-02",
-         101.77
+         120.78
         ],
         [
          "2027-03",
-         115.46
-        ]
-       ]
-      },
-      {
-       "name": "October 2026 EFO (our rough monthly profile)",
-       "kind": "forecast",
-       "colour": "#102A43",
-       "data": [
-        [
-         "2026-04",
-         23.11
-        ],
-        [
-         "2026-05",
-         42.16
-        ],
-        [
-         "2026-06",
-         55.2
-        ],
-        [
-         "2026-07",
-         54.95
-        ],
-        [
-         "2026-08",
-         71.39
-        ],
-        [
-         "2026-09",
-         96.4
-        ],
-        [
-         "2026-10",
-         114.89
-        ],
-        [
-         "2026-11",
-         130.38
-        ],
-        [
-         "2026-12",
-         142.4
-        ],
-        [
-         "2027-01",
-         110.03
-        ],
-        [
-         "2027-02",
-         117.03
-        ],
-        [
-         "2027-03",
-         133.2
+         133.19
         ]
        ]
       }
      ],
-     "note": "Public sector net borrowing excluding public sector banks, added up from April. Recent months are revised, often by a few £ billion. Comparing like months allows for the big seasonal swings (self-assessment tax in January and July, for example). The OBR hasn't yet published monthly profiles for its October 2026 forecast. Our rough one uses the ONS figures for the months it already knew (to August 2026) and spreads the rest of its annual receipts and spending in the earlier profile's pattern.",
-     "source": "ONS Public sector finances; OBR monthly profiles (March 2026 EFO) and October 2026 EFO"
+     "note": "Public sector net borrowing excluding public sector banks, added up from April. Recent months are revised, often by a few £ billion. Comparing like months allows for the big seasonal swings (self-assessment tax in January and July, for example).",
+     "source": "ONS Public sector finances; OBR monthly profiles (October 2026 EFO) and October 2026 EFO"
     }
    ]
   },

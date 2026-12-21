@@ -12,25 +12,25 @@
    "key": "uk",
    "label": "UK",
    "_source": "live",
-   "_date": "2026-12-16",
+   "_date": "2026-12-17",
    "source_url": "https://www.bankofengland.co.uk/boeapps/database/"
   },
   {
    "key": "us",
    "label": "US",
    "_source": "live",
-   "_date": "2026-12-17",
+   "_date": "2026-12-18",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
   },
   {
    "key": "de",
    "label": "Germany",
    "_source": "live",
-   "_date": "2026-12-18",
+   "_date": "2026-12-21",
    "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields"
   }
  ],
- "data_through": "2026-12-18",
+ "data_through": "2026-12-21",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -7734,15 +7734,21 @@
   },
   {
    "date": "2026-12-17",
-   "uk": null,
+   "uk": 5.0,
    "us": 4.99,
    "de": 3.19
   },
   {
    "date": "2026-12-18",
    "uk": null,
-   "us": null,
+   "us": 4.98,
    "de": 3.23
+  },
+  {
+   "date": "2026-12-21",
+   "uk": null,
+   "us": null,
+   "de": 3.25
   }
  ],
  "theme": "blue-amber",

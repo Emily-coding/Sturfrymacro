@@ -3482,15 +3482,15 @@
     "latest": [
      {
       "label": "Borrowing so far this year",
-      "period": "April to October 2026",
-      "value": 111.3,
+      "period": "April to November 2026",
+      "value": 117.1,
       "prefix": "£",
       "unit": "bn"
      },
      {
       "label": "Borrowing",
-      "period": "October 2026",
-      "value": 17.0,
+      "period": "November 2026",
+      "value": 8.7,
       "prefix": "£",
       "unit": "bn"
      }
@@ -3498,8 +3498,8 @@
     "forecasts": [
      {
       "card": "Compared with the OBR",
-      "heading": "Borrowing, April to October 2026",
-      "release": "2026-12-22",
+      "heading": "Borrowing, April to November 2026",
+      "release": "2027-01-22",
       "prefix": "£",
       "unit": "bn",
       "decimals": 1,
@@ -3507,10 +3507,10 @@
        {
         "who": "OBR profile (October 2026 EFO)",
         "colour": "#27AB83",
-        "value": 116.3
+        "value": 125.6
        }
       ],
-      "note": "Actual £111.3bn: £5.0bn below the October 2026 profile (receipts £0.9bn above, spending £4.1bn below)."
+      "note": "Actual £117.1bn: £8.5bn below the October 2026 profile (receipts £0.2bn below, spending £8.6bn below)."
      },
      {
       "card": "Whole year",
@@ -3543,31 +3543,35 @@
        "data": [
         [
          "2026-04",
-         23.11
+         22.93
         ],
         [
          "2026-05",
-         42.16
+         41.65
         ],
         [
          "2026-06",
-         55.2
+         54.36
         ],
         [
          "2026-07",
-         54.95
+         53.89
         ],
         [
          "2026-08",
-         71.39
+         69.94
         ],
         [
          "2026-09",
-         94.27
+         92.07
         ],
         [
          "2026-10",
-         111.3
+         108.45
+        ],
+        [
+         "2026-11",
+         117.13
         ]
        ]
       },
@@ -3578,51 +3582,51 @@
        "data": [
         [
          "2026-04",
-         20.17
+         20.2
         ],
         [
          "2026-05",
-         38.43
+         38.46
         ],
         [
          "2026-06",
-         62.72
+         62.74
         ],
         [
          "2026-07",
-         64.22
+         64.11
         ],
         [
          "2026-08",
-         79.59
+         79.37
         ],
         [
          "2026-09",
-         102.37
+         102.02
         ],
         [
          "2026-10",
-         118.56
+         118.08
         ],
         [
          "2026-11",
-         128.5
+         127.89
         ],
         [
          "2026-12",
-         141.44
+         140.69
         ],
         [
          "2027-01",
-         109.48
+         109.02
         ],
         [
          "2027-02",
-         122.31
+         119.64
         ],
         [
          "2027-03",
-         134.33
+         130.69
         ]
        ]
       },

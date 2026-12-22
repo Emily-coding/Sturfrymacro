@@ -4,60 +4,60 @@
  "forecast": [
   {
    "month": "2026-12",
-   "cpi": 3.21,
+   "cpi": 3.19,
    "contributions": {
-    "Energy": 0.71,
+    "Energy": 0.69,
     "Food and non-alcoholic drinks": 0.14,
-    "Everything else": 2.36
+    "Everything else": 2.37
    }
   },
   {
    "month": "2027-01",
-   "cpi": 3.61,
+   "cpi": 3.56,
    "contributions": {
-    "Energy": 1.25,
+    "Energy": 1.2,
     "Food and non-alcoholic drinks": 0.14,
     "Everything else": 2.22
    }
   },
   {
    "month": "2027-02",
-   "cpi": 3.68,
+   "cpi": 3.63,
    "contributions": {
-    "Energy": 1.29,
+    "Energy": 1.24,
     "Food and non-alcoholic drinks": 0.18,
     "Everything else": 2.21
    }
   },
   {
    "month": "2027-03",
-   "cpi": 3.44,
+   "cpi": 3.39,
    "contributions": {
-    "Energy": 0.97,
+    "Energy": 0.93,
     "Food and non-alcoholic drinks": 0.15,
     "Everything else": 2.32
    }
   },
   {
    "month": "2027-04",
-   "cpi": 3.34,
+   "cpi": 3.29,
    "contributions": {
-    "Energy": 0.83,
+    "Energy": 0.79,
     "Food and non-alcoholic drinks": 0.16,
-    "Everything else": 2.35
+    "Everything else": 2.34
    }
   },
   {
    "month": "2027-05",
-   "cpi": 3.43,
+   "cpi": 3.38,
    "contributions": {
-    "Energy": 0.84,
+    "Energy": 0.8,
     "Food and non-alcoholic drinks": 0.19,
     "Everything else": 2.39
    }
   }
  ],
- "energy": "Energy: Electricity from Ofgem price cap to 2026-12, then our price cap assumption to 2027-03; gas from Ofgem price cap to 2026-12, then our price cap assumption to 2027-03; motor fuels from pump prices to 2026-12-14. Beyond those, Bank of England staff projections (November 2026 MPR).",
+ "energy": "Energy: Electricity from Ofgem price cap to 2026-12, then our price cap assumption to 2027-03; gas from Ofgem price cap to 2026-12, then our price cap assumption to 2027-03; motor fuels from pump prices to 2026-12-21. Beyond those, Bank of England staff projections (November 2026 MPR).",
  "overrides": [
   {
    "component": "07.3.1",
@@ -70,7 +70,7 @@
  "energy_sources": {
   "04.5.1": "Ofgem price cap to 2026-12, then our price cap assumption to 2027-03",
   "04.5.2": "Ofgem price cap to 2026-12, then our price cap assumption to 2027-03",
-  "07.2.2": "pump prices to 2026-12-14"
+  "07.2.2": "pump prices to 2026-12-21"
  },
  "price_cap_projections": [
   {

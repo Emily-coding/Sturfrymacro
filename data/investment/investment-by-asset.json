@@ -12,33 +12,33 @@
    "key": "ipp",
    "label": "Intellectual property (software, R&D)",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/edra/cxnv"
   },
   {
    "key": "buildings",
    "label": "Other buildings and structures",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/edqz/cxnv"
   },
   {
    "key": "ict_machinery",
    "label": "ICT equipment and other machinery",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/edop/cxnv"
   },
   {
    "key": "transport",
    "label": "Transport equipment",
    "_source": "live",
-   "_date": "2026-Q2",
+   "_date": "2026-Q3",
    "source_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/timeseries/edoh/cxnv"
   }
  ],
- "data_through": "2026-Q2",
- "next_release": "2026-12-22",
+ "data_through": "2026-Q3",
+ "next_release": "2027-02-12",
  "status": "ok",
  "data": [
   {
@@ -323,45 +323,52 @@
   },
   {
    "date": "2025-Q1",
-   "ipp": 112.579,
-   "buildings": 94.394,
-   "ict_machinery": 112.459,
-   "transport": 136.031
+   "ipp": 112.197,
+   "buildings": 93.347,
+   "ict_machinery": 112.214,
+   "transport": 135.993
   },
   {
    "date": "2025-Q2",
-   "ipp": 111.687,
-   "buildings": 95.342,
-   "ict_machinery": 109.724,
-   "transport": 121.604
+   "ipp": 111.506,
+   "buildings": 94.842,
+   "ict_machinery": 111.098,
+   "transport": 122.369
   },
   {
    "date": "2025-Q3",
-   "ipp": 113.135,
-   "buildings": 97.768,
-   "ict_machinery": 122.477,
-   "transport": 106.028
+   "ipp": 112.813,
+   "buildings": 96.928,
+   "ict_machinery": 122.031,
+   "transport": 103.502
   },
   {
    "date": "2025-Q4",
-   "ipp": 112.851,
-   "buildings": 102.504,
-   "ict_machinery": 110.587,
-   "transport": 85.457
+   "ipp": 112.6,
+   "buildings": 101.681,
+   "ict_machinery": 110.875,
+   "transport": 85.362
   },
   {
    "date": "2026-Q1",
-   "ipp": 114.177,
-   "buildings": 103.615,
-   "ict_machinery": 111.393,
-   "transport": 116.035
+   "ipp": 113.733,
+   "buildings": 102.495,
+   "ict_machinery": 112.322,
+   "transport": 124.11
   },
   {
    "date": "2026-Q2",
-   "ipp": 115.206,
-   "buildings": 109.954,
-   "ict_machinery": 114.229,
-   "transport": 101.607
+   "ipp": 115.584,
+   "buildings": 107.425,
+   "ict_machinery": 113.279,
+   "transport": 110.486
+  },
+  {
+   "date": "2026-Q3",
+   "ipp": 115.165,
+   "buildings": 111.557,
+   "ict_machinery": 118.339,
+   "transport": 119.671
   }
  ],
  "theme": "blue-amber",

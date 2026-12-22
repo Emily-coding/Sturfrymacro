@@ -230,37 +230,37 @@
   {
    "date": "2025-Q1",
    "business": 108.778,
-   "total_gfcf": 109.885
+   "total_gfcf": 109.679
   },
   {
    "date": "2025-Q2",
    "business": 107.16,
-   "total_gfcf": 110.317
+   "total_gfcf": 110.161
   },
   {
    "date": "2025-Q3",
    "business": 109.837,
-   "total_gfcf": 111.156
+   "total_gfcf": 110.848
   },
   {
    "date": "2025-Q4",
    "business": 107.518,
-   "total_gfcf": 110.781
+   "total_gfcf": 110.8
   },
   {
    "date": "2026-Q1",
    "business": 110.745,
-   "total_gfcf": 112.731
+   "total_gfcf": 112.425
   },
   {
    "date": "2026-Q2",
    "business": 112.687,
-   "total_gfcf": 113.79
+   "total_gfcf": 113.821
   },
   {
    "date": "2026-Q3",
    "business": 113.177,
-   "total_gfcf": 115.765
+   "total_gfcf": 115.153
   }
  ],
  "theme": "blue-amber",

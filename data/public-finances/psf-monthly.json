@@ -12,175 +12,180 @@
    "key": "receipts",
    "label": "Current receipts",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/jw2o/pusf"
   },
   {
    "key": "spending",
    "label": "Total managed expenditure",
    "_source": "live",
-   "_date": "2026-10",
+   "_date": "2026-11",
    "source_url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/kx5q/pusf"
   }
  ],
- "data_through": "2026-10",
- "next_release": "2026-12-22",
+ "data_through": "2026-11",
+ "next_release": "2027-01-22",
  "status": "ok",
  "data": [
   {
    "date": "2024-04",
-   "receipts": 86252.0,
-   "spending": 105628.0
+   "receipts": 86167.0,
+   "spending": 105623.0
   },
   {
    "date": "2024-05",
-   "receipts": 85677.0,
-   "spending": 103221.0
+   "receipts": 85589.0,
+   "spending": 103216.0
   },
   {
    "date": "2024-06",
-   "receipts": 89569.0,
-   "spending": 104196.0
+   "receipts": 89485.0,
+   "spending": 104191.0
   },
   {
    "date": "2024-07",
-   "receipts": 99782.0,
-   "spending": 103670.0
+   "receipts": 99703.0,
+   "spending": 103664.0
   },
   {
    "date": "2024-08",
-   "receipts": 88483.0,
-   "spending": 103282.0
+   "receipts": 88402.0,
+   "spending": 103278.0
   },
   {
    "date": "2024-09",
-   "receipts": 87865.0,
-   "spending": 106578.0
+   "receipts": 87763.0,
+   "spending": 106570.0
   },
   {
    "date": "2024-10",
-   "receipts": 89329.0,
-   "spending": 108421.0
+   "receipts": 89216.0,
+   "spending": 108416.0
   },
   {
    "date": "2024-11",
-   "receipts": 89634.0,
-   "spending": 102897.0
+   "receipts": 89522.0,
+   "spending": 102892.0
   },
   {
    "date": "2024-12",
-   "receipts": 95099.0,
-   "spending": 113517.0
+   "receipts": 95017.0,
+   "spending": 113513.0
   },
   {
    "date": "2025-01",
-   "receipts": 126490.0,
-   "spending": 111530.0
+   "receipts": 126357.0,
+   "spending": 111386.0
   },
   {
    "date": "2025-02",
-   "receipts": 96329.0,
-   "spending": 107975.0
+   "receipts": 96190.0,
+   "spending": 107829.0
   },
   {
    "date": "2025-03",
-   "receipts": 105990.0,
-   "spending": 119433.0
+   "receipts": 105875.0,
+   "spending": 119291.0
   },
   {
    "date": "2025-04",
-   "receipts": 92023.0,
-   "spending": 112194.0
+   "receipts": 92067.0,
+   "spending": 112263.0
   },
   {
    "date": "2025-05",
-   "receipts": 90942.0,
-   "spending": 109200.0
+   "receipts": 91001.0,
+   "spending": 109268.0
   },
   {
    "date": "2025-06",
-   "receipts": 94172.0,
-   "spending": 118458.0
+   "receipts": 94251.0,
+   "spending": 118524.0
   },
   {
    "date": "2025-07",
-   "receipts": 108612.0,
-   "spending": 110114.0
+   "receipts": 108714.0,
+   "spending": 110090.0
   },
   {
    "date": "2025-08",
-   "receipts": 95200.0,
-   "spending": 110574.0
+   "receipts": 95296.0,
+   "spending": 110550.0
   },
   {
    "date": "2025-09",
-   "receipts": 94336.0,
-   "spending": 117114.0
+   "receipts": 94430.0,
+   "spending": 117084.0
   },
   {
    "date": "2025-10",
-   "receipts": 95940.0,
-   "spending": 112131.0
+   "receipts": 96056.0,
+   "spending": 112118.0
   },
   {
    "date": "2025-11",
-   "receipts": 96570.0,
-   "spending": 106505.0
+   "receipts": 96685.0,
+   "spending": 106491.0
   },
   {
    "date": "2025-12",
-   "receipts": 102096.0,
-   "spending": 115039.0
+   "receipts": 102220.0,
+   "spending": 115025.0
   },
   {
    "date": "2026-01",
-   "receipts": 143408.0,
-   "spending": 111448.0
+   "receipts": 143470.0,
+   "spending": 111800.0
   },
   {
    "date": "2026-02",
-   "receipts": 105710.0,
-   "spending": 118537.0
+   "receipts": 105772.0,
+   "spending": 116390.0
   },
   {
    "date": "2026-03",
-   "receipts": 112262.0,
-   "spending": 124284.0
+   "receipts": 112344.0,
+   "spending": 123394.0
   },
   {
    "date": "2026-04",
-   "receipts": 95396.0,
-   "spending": 118510.0
+   "receipts": 95509.0,
+   "spending": 118442.0
   },
   {
    "date": "2026-05",
-   "receipts": 97748.0,
-   "spending": 116791.0
+   "receipts": 97856.0,
+   "spending": 116569.0
   },
   {
    "date": "2026-06",
-   "receipts": 103070.0,
-   "spending": 116108.0
+   "receipts": 103083.0,
+   "spending": 115795.0
   },
   {
    "date": "2026-07",
-   "receipts": 115080.0,
-   "spending": 114838.0
+   "receipts": 115309.0,
+   "spending": 114836.0
   },
   {
    "date": "2026-08",
-   "receipts": 99772.0,
-   "spending": 116207.0
+   "receipts": 100116.0,
+   "spending": 116173.0
   },
   {
    "date": "2026-09",
-   "receipts": 100177.0,
-   "spending": 123058.0
+   "receipts": 101004.0,
+   "spending": 123136.0
   },
   {
    "date": "2026-10",
-   "receipts": 103155.0,
-   "spending": 120191.0
+   "receipts": 101912.0,
+   "spending": 118290.0
+  },
+  {
+   "date": "2026-11",
+   "receipts": 100942.0,
+   "spending": 109617.0
   }
  ],
  "theme": "blue-amber",

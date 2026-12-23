@@ -42,7 +42,7 @@
     "forecasts": [
      {
       "heading": "Q4 2026 GDP growth, q/q",
-      "release": "2026-12-22",
+      "release": null,
       "unit": "%",
       "items": [
        {
@@ -527,16 +527,16 @@
        "colour": "#9FB3C8"
       },
       {
-       "name": "United Kingdom",
-       "value": 1.93,
-       "period": "",
-       "colour": "#186FAF"
-      },
-      {
        "name": "Canada",
        "value": 1.78,
        "period": "",
        "colour": "#9FB3C8"
+      },
+      {
+       "name": "United Kingdom",
+       "value": 1.75,
+       "period": "",
+       "colour": "#186FAF"
       },
       {
        "name": "Germany",
@@ -1872,7 +1872,7 @@
     "forecasts": [
      {
       "heading": "Q4 2026 business investment, q/q",
-      "release": "2026-12-22",
+      "release": "2027-02-12",
       "unit": "%",
       "items": [
        {

@@ -26,11 +26,11 @@
    "key": "de",
    "label": "Germany",
    "_source": "live",
-   "_date": "2026-12-22",
+   "_date": "2026-12-23",
    "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields"
   }
  ],
- "data_through": "2026-12-22",
+ "data_through": "2026-12-23",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -7755,6 +7755,12 @@
    "uk": null,
    "us": 5.02,
    "de": 3.28
+  },
+  {
+   "date": "2026-12-23",
+   "uk": null,
+   "us": null,
+   "de": 3.3
   }
  ],
  "theme": "blue-amber",

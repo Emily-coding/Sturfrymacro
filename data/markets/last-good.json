@@ -5020,10 +5020,14 @@
 [
 "2026-12-21",
 4.0
+],
+[
+"2026-12-22",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-22"
+"stored": "2026-12-23"
 },
 "bond-yields-10y/de": {
 "obs": [
@@ -10102,10 +10106,14 @@
 [
 "2026-12-22",
 3.28
+],
+[
+"2026-12-23",
+3.3
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-"stored": "2026-12-22"
+"stored": "2026-12-23"
 },
 "bond-yields-10y/uk": {
 "obs": [
@@ -25120,6 +25128,10 @@
 [
 "2026-12-21",
 10753.5
+],
+[
+"2026-12-23",
+10941.87
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
@@ -40352,10 +40364,14 @@
 [
 "2026-12-21",
 1.193
+],
+[
+"2026-12-22",
+1.195
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-22"
+"stored": "2026-12-23"
 },
 "sterling/usd": {
 "obs": [
@@ -45378,9 +45394,13 @@
 [
 "2026-12-21",
 1.2777
+],
+[
+"2026-12-22",
+1.2793
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-22"
+"stored": "2026-12-23"
 }
 }

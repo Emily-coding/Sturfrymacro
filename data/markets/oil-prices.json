@@ -12,18 +12,18 @@
    "key": "brent",
    "label": "Brent",
    "_source": "live",
-   "_date": "2026-12-15",
+   "_date": "2026-12-22",
    "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm"
   },
   {
    "key": "wti",
    "label": "WTI",
    "_source": "live",
-   "_date": "2026-12-15",
+   "_date": "2026-12-22",
    "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm"
   }
  ],
- "data_through": "2026-12-15",
+ "data_through": "2026-12-22",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -6401,6 +6401,31 @@
    "date": "2026-12-15",
    "brent": 83.33,
    "wti": 77.73
+  },
+  {
+   "date": "2026-12-16",
+   "brent": 85.39,
+   "wti": 80.1
+  },
+  {
+   "date": "2026-12-17",
+   "brent": 92.59,
+   "wti": 83.67
+  },
+  {
+   "date": "2026-12-18",
+   "brent": 90.39,
+   "wti": 83.67
+  },
+  {
+   "date": "2026-12-21",
+   "brent": 92.01,
+   "wti": 84.47
+  },
+  {
+   "date": "2026-12-22",
+   "brent": 93.05,
+   "wti": 86.64
   }
  ],
  "theme": "blue-amber",

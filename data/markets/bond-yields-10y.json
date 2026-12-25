@@ -19,7 +19,7 @@
    "key": "us",
    "label": "US",
    "_source": "live",
-   "_date": "2026-12-23",
+   "_date": "2026-12-24",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
   },
   {
@@ -30,7 +30,7 @@
    "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields"
   }
  ],
- "data_through": "2026-12-23",
+ "data_through": "2026-12-24",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -7761,6 +7761,12 @@
    "uk": null,
    "us": 5.03,
    "de": 3.3
+  },
+  {
+   "date": "2026-12-24",
+   "uk": null,
+   "us": 5.04,
+   "de": null
   }
  ],
  "theme": "blue-amber",

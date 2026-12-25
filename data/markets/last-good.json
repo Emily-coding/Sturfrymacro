@@ -20110,10 +20110,14 @@
 [
 "2026-12-23",
 5.03
+],
+[
+"2026-12-24",
+5.04
 ]
 ],
 "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-"stored": "2026-12-24"
+"stored": "2026-12-25"
 },
 "ftse-100/ftse100": {
 "obs": [
@@ -25147,11 +25151,11 @@
 ],
 [
 "2026-12-24",
-10946.32
+10938.0
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-24"
+"stored": "2026-12-25"
 },
 "gas-price-uk/gas": {
 "obs": [

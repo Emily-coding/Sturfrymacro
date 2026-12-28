@@ -12,7 +12,7 @@
    "key": "gbr",
    "label": "United Kingdom",
    "_source": "live",
-   "_date": "2026-08",
+   "_date": "2026-09",
    "source_url": "https://data-explorer.oecd.org"
   },
   {
@@ -984,7 +984,7 @@
   },
   {
    "date": "2026-09",
-   "gbr": null,
+   "gbr": 4.7,
    "usa": 4.2,
    "deu": 4.1,
    "fra": 8.3,

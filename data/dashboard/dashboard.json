@@ -522,21 +522,21 @@
      "bars": [
       {
        "name": "United States",
-       "value": 2.24,
+       "value": 2.23,
        "period": "",
        "colour": "#9FB3C8"
-      },
-      {
-       "name": "United Kingdom",
-       "value": 1.93,
-       "period": "",
-       "colour": "#186FAF"
       },
       {
        "name": "Canada",
        "value": 1.78,
        "period": "",
        "colour": "#9FB3C8"
+      },
+      {
+       "name": "United Kingdom",
+       "value": 1.75,
+       "period": "",
+       "colour": "#186FAF"
       },
       {
        "name": "Germany",

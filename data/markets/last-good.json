@@ -10114,10 +10114,14 @@
 [
 "2026-12-23",
 3.3
+],
+[
+"2026-12-28",
+3.33
 ]
 ],
 "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields",
-"stored": "2026-12-23"
+"stored": "2026-12-28"
 },
 "bond-yields-10y/uk": {
 "obs": [

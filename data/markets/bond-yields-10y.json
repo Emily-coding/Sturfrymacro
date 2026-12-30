@@ -19,18 +19,18 @@
    "key": "us",
    "label": "US",
    "_source": "live",
-   "_date": "2026-12-28",
+   "_date": "2026-12-29",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
   },
   {
    "key": "de",
    "label": "Germany",
    "_source": "live",
-   "_date": "2026-12-29",
+   "_date": "2026-12-30",
    "source_url": "https://www.bundesbank.de/en/statistics/money-and-capital-markets/interest-rates-and-yields"
   }
  ],
- "data_through": "2026-12-29",
+ "data_through": "2026-12-30",
  "next_release": null,
  "status": "ok",
  "data": [
@@ -7777,8 +7777,14 @@
   {
    "date": "2026-12-29",
    "uk": null,
-   "us": null,
+   "us": 5.07,
    "de": 3.37
+  },
+  {
+   "date": "2026-12-30",
+   "uk": null,
+   "us": null,
+   "de": 3.35
   }
  ],
  "theme": "blue-amber",

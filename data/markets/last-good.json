@@ -5036,10 +5036,14 @@
 [
 "2026-12-29",
 4.0
+],
+[
+"2026-12-30",
+4.0
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-30"
+"stored": "2026-12-31"
 },
 "bond-yields-10y/de": {
 "obs": [
@@ -20142,10 +20146,14 @@
 [
 "2026-12-29",
 5.07
+],
+[
+"2026-12-30",
+5.06
 ]
 ],
 "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
-"stored": "2026-12-30"
+"stored": "2026-12-31"
 },
 "ftse-100/ftse100": {
 "obs": [
@@ -25187,11 +25195,15 @@
 ],
 [
 "2026-12-30",
-10965.13
+10948.6
+],
+[
+"2026-12-31",
+10954.15
 ]
 ],
 "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
-"stored": "2026-12-30"
+"stored": "2026-12-31"
 },
 "gas-price-uk/gas": {
 "obs": [
@@ -30460,10 +30472,22 @@
 [
 "2026-12-22",
 93.05
+],
+[
+"2026-12-23",
+90.23
+],
+[
+"2026-12-24",
+90.11
+],
+[
+"2026-12-29",
+88.09
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-12-24"
+"stored": "2026-12-31"
 },
 "oil-prices/wti": {
 "obs": [
@@ -35434,10 +35458,26 @@
 [
 "2026-12-22",
 86.64
+],
+[
+"2026-12-23",
+84.02
+],
+[
+"2026-12-24",
+83.18
+],
+[
+"2026-12-28",
+82.42
+],
+[
+"2026-12-29",
+80.9
 ]
 ],
 "source_url": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
-"stored": "2026-12-24"
+"stored": "2026-12-31"
 },
 "sterling/eur": {
 "obs": [
@@ -40476,10 +40516,14 @@
 [
 "2026-12-29",
 1.1984
+],
+[
+"2026-12-30",
+1.1991
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-30"
+"stored": "2026-12-31"
 },
 "sterling/usd": {
 "obs": [
@@ -45518,9 +45562,13 @@
 [
 "2026-12-29",
 1.2775
+],
+[
+"2026-12-30",
+1.2733
 ]
 ],
 "source_url": "https://www.bankofengland.co.uk/boeapps/database/",
-"stored": "2026-12-30"
+"stored": "2026-12-31"
 }
 }

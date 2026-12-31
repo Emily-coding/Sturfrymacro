@@ -12,14 +12,14 @@
   {
    "slug": "bank-rate",
    "title": "Bank Rate",
-   "data_through": "2026-12-29",
+   "data_through": "2026-12-30",
    "next_release": null,
    "status": "ok"
   },
   {
    "slug": "oil-prices",
    "title": "Crude oil prices",
-   "data_through": "2026-12-22",
+   "data_through": "2026-12-29",
    "next_release": null,
    "status": "ok"
   },
@@ -33,14 +33,14 @@
   {
    "slug": "ftse-100",
    "title": "FTSE 100",
-   "data_through": "2026-12-30",
+   "data_through": "2026-12-31",
    "next_release": null,
    "status": "ok"
   },
   {
    "slug": "sterling",
    "title": "Sterling exchange rates",
-   "data_through": "2026-12-29",
+   "data_through": "2026-12-30",
    "next_release": null,
    "status": "ok"
   }

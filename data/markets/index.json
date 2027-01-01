@@ -7,7 +7,7 @@
    "title": "10-year government bond yields",
    "data_through": "2026-12-30",
    "next_release": null,
-   "status": "ok"
+   "status": "stale"
   },
   {
    "slug": "bank-rate",

@@ -18,7 +18,7 @@
   {
    "key": "us",
    "label": "US",
-   "_source": "live",
+   "_source": "last-good",
    "_date": "2026-12-30",
    "source_url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates"
   },
@@ -32,7 +32,7 @@
  ],
  "data_through": "2026-12-30",
  "next_release": null,
- "status": "ok",
+ "status": "stale",
  "data": [
   {
    "date": "2022-01-03",
